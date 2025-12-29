@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.snk.pro",
+  "appName": "SNK Pro ERP",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

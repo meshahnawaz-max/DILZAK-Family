@@ -1,0 +1,9 @@
+{
+  "name": "SNK Pro: Advanced Manufacturing/ Accounting",
+  "description": "A comprehensive cross-platform manufacturing accounting and ERP suite featuring multi-currency (PKR/USD), multi-godown management, BOM-based production tracking, and a smart Vyapar (.vyb) import engine powered by Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
